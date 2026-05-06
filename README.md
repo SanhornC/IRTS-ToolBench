@@ -402,6 +402,14 @@ General-purpose time-series analysis tools covering numerical, pattern-detection
 
 ---
 
+## Related Repository
+
+This benchmark is derived from our main development repository, which includes the full agent framework, tool library source code, and experimental infrastructure:
+
+**[Irregular-Time-Series-IRTS](https://github.com/SanhornC/Irregular-Time-Series-IRTS-)** — contains the complete TSIR agent implementation, tool development, and training/evaluation pipelines.
+
+---
+
 ## Citation
 
 This is a course project benchmark for **CS498: AI Agents** at UIUC.
