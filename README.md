@@ -404,15 +404,9 @@ General-purpose time-series analysis tools covering numerical, pattern-detection
 
 ## Citation
 
-If you use IRTS-ToolBench in your research, please cite:
+This is a course project benchmark for **CS498: AI Agents** at UIUC.
 
-```bibtex
-@inproceedings{irts_toolbench_2026,
-  title     = {Towards Verifiable Agentic Data Science: Solving Irregular TSQA via Tool-Grounded Reasoning},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2026},
-}
-```
+Team members: sanhorn2@illinois.edu, xc52@illinois.edu, boyul5@illinois.edu, royzhao2@illinois.edu
 
 ---
 
