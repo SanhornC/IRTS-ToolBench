@@ -1,0 +1,3 @@
+Forecasting and Anomaly Detection
+– anomaly_detection. (anomaly_threshold). Detects anomalies in multivariate time series using the state-of-the-art zero-shot detector DADA (Shentu et al., 2024) based on reconstruction error (MSE); selects the most significant anomalies by interpreting the threshold as a top percentage (if 0-1) or a specific count (if ≥ 1). Best suited for inputs with at least 100 timesteps; longer inputs are chunked into 100-step windows, and shorter inputs are padded but may be less reliable.
+– forecaster. (forecast_horizon). Generates forecasts for multivariate time series using the state-of-theart zero-shot forecaster LightGTS (Wang et al., 2025c); returns predicted values for all channels.

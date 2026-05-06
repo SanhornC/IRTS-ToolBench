@@ -1,0 +1,56 @@
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual / conda environments ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+conda-meta/
+*.egg-info/
+dist/
+build/
+
+# ── Secrets / environment variables ───────────────────────────────────────────
+.env
+*.env
+.env.*
+
+# ── Benchmark parquet files ────────────────────────────────────────────────────
+# Ignore all parquet files except the single cleaned benchmark dataset.
+*.parquet
+!benchmark/irts_cleaned_benchmark.parquet
+
+# ── Evaluation output files ────────────────────────────────────────────────────
+results/*.csv
+results/*_report.md
+
+# ── Logs and output ────────────────────────────────────────────────────────────
+*.log
+*.out
+logs/
+outputs/
+
+# ── Model checkpoints ─────────────────────────────────────────────────────────
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*~

@@ -1,0 +1,20 @@
+# Core data packages
+numpy==1.21.4
+pandas==1.3.4
+pyarrow==23.0.1          # pandas parquet backend
+
+# Schema validation (tsir_agent)
+pydantic==2.13.1
+
+# OpenAI-compatible API client (deepseek_v4_flash and other openai_chat providers)
+openai==2.32.0
+
+# Deep-learning tools (FORECASTER and ANOMALY_DETECTION tools)
+torch==2.11.0
+transformers==4.57.6
+
+# NOTE: the following packages are proprietary and NOT on PyPI.
+# They are required to run the default Tinker-based evaluation backend
+# (model configs: qwen3_6, qwen3_5_4b).
+# Install them from your internal package registry before running run_eval.py:
+#   pip install tinker tinker-cookbook
